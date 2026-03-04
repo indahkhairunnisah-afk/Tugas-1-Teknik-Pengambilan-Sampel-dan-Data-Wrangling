@@ -1,0 +1,27 @@
+[
+  {
+    "age": 70,
+    "chol": 322,
+    "thalach": 109
+  },
+  {
+    "age": 67,
+    "chol": 564,
+    "thalach": 160
+  },
+  {
+    "age": 57,
+    "chol": 261,
+    "thalach": 141
+  },
+  {
+    "age": 64,
+    "chol": 263,
+    "thalach": 105
+  },
+  {
+    "age": 74,
+    "chol": 269,
+    "thalach": 121
+  }
+]
